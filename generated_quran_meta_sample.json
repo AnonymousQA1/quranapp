@@ -1,0 +1,158 @@
+{
+  "001": [
+    {
+      "surah": 1,
+      "ayah": 1,
+      "x": 120,
+      "y": 230,
+      "width": 250,
+      "height": 35,
+      "text": "Ayah 1 of Surah 1",
+      "audio": "https://verses.quran.com/Abdul_Basit/Murattal/001001.mp3"
+    },
+    {
+      "surah": 1,
+      "ayah": 2,
+      "x": 140,
+      "y": 260,
+      "width": 250,
+      "height": 35,
+      "text": "Ayah 2 of Surah 1",
+      "audio": "https://verses.quran.com/Abdul_Basit/Murattal/001002.mp3"
+    },
+    {
+      "surah": 1,
+      "ayah": 3,
+      "x": 160,
+      "y": 290,
+      "width": 250,
+      "height": 35,
+      "text": "Ayah 3 of Surah 1",
+      "audio": "https://verses.quran.com/Abdul_Basit/Murattal/001003.mp3"
+    },
+    {
+      "surah": 1,
+      "ayah": 4,
+      "x": 180,
+      "y": 320,
+      "width": 250,
+      "height": 35,
+      "text": "Ayah 4 of Surah 1",
+      "audio": "https://verses.quran.com/Abdul_Basit/Murattal/001004.mp3"
+    },
+    {
+      "surah": 1,
+      "ayah": 5,
+      "x": 200,
+      "y": 350,
+      "width": 250,
+      "height": 35,
+      "text": "Ayah 5 of Surah 1",
+      "audio": "https://verses.quran.com/Abdul_Basit/Murattal/001005.mp3"
+    }
+  ],
+  "002": [
+    {
+      "surah": 2,
+      "ayah": 1,
+      "x": 120,
+      "y": 230,
+      "width": 250,
+      "height": 35,
+      "text": "Ayah 1 of Surah 2",
+      "audio": "https://verses.quran.com/Abdul_Basit/Murattal/002001.mp3"
+    },
+    {
+      "surah": 2,
+      "ayah": 2,
+      "x": 140,
+      "y": 260,
+      "width": 250,
+      "height": 35,
+      "text": "Ayah 2 of Surah 2",
+      "audio": "https://verses.quran.com/Abdul_Basit/Murattal/002002.mp3"
+    },
+    {
+      "surah": 2,
+      "ayah": 3,
+      "x": 160,
+      "y": 290,
+      "width": 250,
+      "height": 35,
+      "text": "Ayah 3 of Surah 2",
+      "audio": "https://verses.quran.com/Abdul_Basit/Murattal/002003.mp3"
+    },
+    {
+      "surah": 2,
+      "ayah": 4,
+      "x": 180,
+      "y": 320,
+      "width": 250,
+      "height": 35,
+      "text": "Ayah 4 of Surah 2",
+      "audio": "https://verses.quran.com/Abdul_Basit/Murattal/002004.mp3"
+    },
+    {
+      "surah": 2,
+      "ayah": 5,
+      "x": 200,
+      "y": 350,
+      "width": 250,
+      "height": 35,
+      "text": "Ayah 5 of Surah 2",
+      "audio": "https://verses.quran.com/Abdul_Basit/Murattal/002005.mp3"
+    }
+  ],
+  "003": [
+    {
+      "surah": 3,
+      "ayah": 1,
+      "x": 120,
+      "y": 230,
+      "width": 250,
+      "height": 35,
+      "text": "Ayah 1 of Surah 3",
+      "audio": "https://verses.quran.com/Abdul_Basit/Murattal/003001.mp3"
+    },
+    {
+      "surah": 3,
+      "ayah": 2,
+      "x": 140,
+      "y": 260,
+      "width": 250,
+      "height": 35,
+      "text": "Ayah 2 of Surah 3",
+      "audio": "https://verses.quran.com/Abdul_Basit/Murattal/003002.mp3"
+    },
+    {
+      "surah": 3,
+      "ayah": 3,
+      "x": 160,
+      "y": 290,
+      "width": 250,
+      "height": 35,
+      "text": "Ayah 3 of Surah 3",
+      "audio": "https://verses.quran.com/Abdul_Basit/Murattal/003003.mp3"
+    },
+    {
+      "surah": 3,
+      "ayah": 4,
+      "x": 180,
+      "y": 320,
+      "width": 250,
+      "height": 35,
+      "text": "Ayah 4 of Surah 3",
+      "audio": "https://verses.quran.com/Abdul_Basit/Murattal/003004.mp3"
+    },
+    {
+      "surah": 3,
+      "ayah": 5,
+      "x": 200,
+      "y": 350,
+      "width": 250,
+      "height": 35,
+      "text": "Ayah 5 of Surah 3",
+      "audio": "https://verses.quran.com/Abdul_Basit/Murattal/003005.mp3"
+    }
+  ]
+}
